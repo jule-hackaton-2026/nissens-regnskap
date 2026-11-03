@@ -1,0 +1,1232 @@
+[
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-01",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-01",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-01",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-01",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-01",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-01",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-01",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-02",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-02",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-02",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-02",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-02",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-02",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-02",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-03",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-03",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-03",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-03",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-03",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 4,
+    "aktivitet": "Reise Bergen–Trondheim, kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-03",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 3.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-03",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-03",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-04",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-04",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-04",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-04",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-04",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-04",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-04",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-07",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-07",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-07",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-07",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-07",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-07",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Planlegging juleleveranse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-08",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-08",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-08",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-08",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-08",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-08",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-09",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-09",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-09",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-09",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-09",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-09",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-10",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-10",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-10",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-10",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-10",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-10",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-11",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-11",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 10,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-11",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-11",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-11",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-11",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-12",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 6,
+    "aktivitet": "Produksjonssetting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-14",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-14",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-14",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-14",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-14",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-14",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-14",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-15",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-15",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-15",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-16",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-16",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-16",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Planlegging juleleveranse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-17",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-17",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-17",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-18",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-18",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-18",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-21",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-21",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-21",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Dokumentasjon",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-22",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-22",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-22",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-23",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-23",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-23",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-24",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "vakt",
+    "status": "prognose",
+    "kommentar": "Julevakt"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-25",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "vakt",
+    "status": "prognose",
+    "kommentar": "Julevakt"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-25",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose",
+    "kommentar": "Kopiert fra forrige uke"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-26",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "vakt",
+    "status": "prognose",
+    "kommentar": "Julevakt"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-27",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "vakt",
+    "status": "prognose",
+    "kommentar": "Julevakt"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-28",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-28",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-28",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Testing av juleleveransen",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-29",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-29",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-29",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innbyggerportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k1",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k2",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporings-API",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k3",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k4",
+    "dato": "2026-12-30",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Utvikling målerplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k5",
+    "dato": "2026-12-30",
+    "prosjekt": "P-POL-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k6",
+    "dato": "2026-12-30",
+    "prosjekt": "P-PEPP-PORT",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k8",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varslingstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "k7",
+    "dato": "2026-12-31",
+    "prosjekt": "P-NORD-PAKK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose",
+    "kommentar": "Kopiert fra forrige uke"
+  }
+]

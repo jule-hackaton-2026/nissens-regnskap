@@ -1,0 +1,67 @@
+[
+  {
+    "id": "K1",
+    "prosjekt": "P-NORD-PAKK",
+    "kunde": "Nordpolen Logistikk AS",
+    "beskrivelse": "Pakkesporing 2.0",
+    "periode": {
+      "fra": "2026-08-01",
+      "til": "2027-01-31"
+    },
+    "timepris": 1200,
+    "ramme": "Inntil 600 timer per kalendermåned for hele teamet.",
+    "vilkår": [
+      "Timer utover 7,5 per person per dag faktureres bare når kundens prosjektleder har godkjent dem skriftlig på forhånd.",
+      "Reisetid faktureres ikke."
+    ],
+    "kundens_prosjektleder": "Randi Polarsirkel <randi.polarsirkel@nordpolen.example>",
+    "endringer": [
+      {
+        "tillegg": 1,
+        "signert": "2026-09-15",
+        "endring": "Timepris justert fra 1200 til 1250 kr fra 1. oktober 2026."
+      },
+      {
+        "tillegg": 2,
+        "signert": "2026-11-20",
+        "endring": "Rammen for desember 2026 økes til 700 timer på grunn av juleleveransen. Fra januar gjelder 600 timer igjen."
+      }
+    ]
+  },
+  {
+    "id": "K2",
+    "prosjekt": "P-PEPP-PORT",
+    "kunde": "Pepperkakebyen kommune",
+    "beskrivelse": "Innbyggerportal",
+    "periode": {
+      "fra": "2026-03-01",
+      "til": "2026-11-30"
+    },
+    "timepris": 1100,
+    "ramme": "Inntil 1400 timer totalt.",
+    "vilkår": [
+      "Arbeid etter kontraktens sluttdato faktureres ikke uten ny skriftlig avtale."
+    ],
+    "kundens_prosjektleder": "Gunnar Glasur <gunnar.glasur@pepperkakebyen.example>",
+    "endringer": []
+  },
+  {
+    "id": "K3",
+    "prosjekt": "P-POL-DRIFT",
+    "kunde": "Polarlys Energi AS",
+    "beskrivelse": "Drift og videreutvikling av målerplattformen",
+    "periode": {
+      "fra": "2026-01-01",
+      "til": "2026-12-31"
+    },
+    "timepris": 1150,
+    "ramme": "Ingen fast ramme. Månedlig rapport over timer.",
+    "vilkår": [
+      "Reisetid faktureres ikke.",
+      "Helgearbeid utenom avtalt vakt krever skriftlig forhåndsgodkjenning fra kundens driftsansvarlig.",
+      "Julevakt 24.12 kl. 08:00 til 28.12 kl. 08:00 faktureres med vaktsats 4000 kr per døgn, ikke timepris. Timer på vakt føres med aktivitet «vakt»."
+    ],
+    "kundens_prosjektleder": "Siri Nordlys <siri.nordlys@polarlys.example>",
+    "endringer": []
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "k1",
+    "navn": "Kari Granli",
+    "rolle": "Seniorutvikler",
+    "epost": "kari.granli@verkstedet.example"
+  },
+  {
+    "id": "k2",
+    "navn": "Karl Granli",
+    "rolle": "Utvikler",
+    "epost": "karl.granli@verkstedet.example"
+  },
+  {
+    "id": "k3",
+    "navn": "Stine Snøfjell",
+    "rolle": "Utvikler",
+    "epost": "stine.snofjell@verkstedet.example"
+  },
+  {
+    "id": "k4",
+    "navn": "Nils Nissedal",
+    "rolle": "Driftsingeniør",
+    "epost": "nils.nissedal@verkstedet.example"
+  },
+  {
+    "id": "k5",
+    "navn": "Ingrid Isbre",
+    "rolle": "Utvikler",
+    "epost": "ingrid.isbre@verkstedet.example"
+  },
+  {
+    "id": "k6",
+    "navn": "Petter Pepperdal",
+    "rolle": "Utvikler",
+    "epost": "petter.pepperdal@verkstedet.example"
+  },
+  {
+    "id": "k7",
+    "navn": "Live Lysheim",
+    "rolle": "Prosjektleder",
+    "epost": "live.lysheim@verkstedet.example"
+  },
+  {
+    "id": "k8",
+    "navn": "Tor Tindefrost",
+    "rolle": "Utvikler",
+    "epost": "tor.tindefrost@verkstedet.example"
+  }
+]

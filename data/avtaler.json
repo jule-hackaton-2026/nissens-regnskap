@@ -1,0 +1,66 @@
+[
+  {
+    "id": "a1",
+    "dato": "2026-09-02",
+    "fra": "Randi Polarsirkel <randi.polarsirkel@nordpolen.example>",
+    "til": "Live Lysheim",
+    "emne": "Ramme for høsten",
+    "tekst": "Hei Live. Bekrefter at rammen er 600 timer i måneden for teamet, som i kontrakten. Si fra i god tid hvis dere ser at det ikke holder. Hilsen Randi"
+  },
+  {
+    "id": "a2",
+    "dato": "2026-10-15",
+    "fra": "Gunnar Glasur <gunnar.glasur@pepperkakebyen.example>",
+    "til": "Petter Pepperdal",
+    "emne": "Veien videre for portalen",
+    "tekst": "Hei Petter. Vi ser på om vi kan forlenge ut året. Det avhenger av budsjettmøtet i november, så jeg kommer tilbake til dere etter det. Mvh Gunnar"
+  },
+  {
+    "id": "a3",
+    "dato": "2026-11-20",
+    "fra": "Randi Polarsirkel <randi.polarsirkel@nordpolen.example>",
+    "til": "Live Lysheim",
+    "emne": "Tillegg 2 signert",
+    "tekst": "Hei. Tillegg 2 er signert hos oss, så dere har 700 timer i desember. Lykke til med juleleveransen! Randi"
+  },
+  {
+    "id": "a4",
+    "dato": "2026-12-04",
+    "fra": "Randi Polarsirkel <randi.polarsirkel@nordpolen.example>",
+    "til": "Live Lysheim",
+    "emne": "Overtid Granli uke 50",
+    "tekst": "Hei Live. Som avtalt på møtet i dag: jeg godkjenner inntil 2,5 timer ekstra per dag for Kari Granli i uke 50, så vi får sporings-API-et i mål før jul. Hilsen Randi"
+  },
+  {
+    "id": "a5",
+    "dato": "2026-11-27",
+    "fra": "Siri Nordlys <siri.nordlys@polarlys.example>",
+    "til": "Nils Nissedal",
+    "emne": "Julevakt",
+    "tekst": "Hei Nils. Bekrefter at du har julevakten fra 24.12 kl. 08:00 til 28.12 kl. 08:00, slik kontrakten beskriver. Takk for at du tar den! Siri"
+  },
+  {
+    "id": "a6",
+    "dato": "2026-12-01",
+    "fra": "Økonomi <okonomi@verkstedet.example>",
+    "til": "Alle konsulenter",
+    "emne": "Timer for desember må leveres 15. desember",
+    "tekst": "Hei alle. På grunn av juleferien fakturerer vi desember før jul. Før timene til og med 14. desember, og legg inn resten av måneden som prognose innen 15. desember kl. 12. Prognosen rettes i januar hvis noe endrer seg. God jul fra økonomi"
+  },
+  {
+    "id": "a7",
+    "dato": "2026-12-10",
+    "fra": "Siri Nordlys <siri.nordlys@polarlys.example>",
+    "til": "Ingrid Isbre",
+    "emne": "Prodsetting",
+    "tekst": "Hei Ingrid. Hvis testene er grønne i morgen, kan vi kanskje flytte prodsettingen til lørdag. Jeg bekrefter i morgen. Siri"
+  },
+  {
+    "id": "a8",
+    "dato": "2026-12-02",
+    "fra": "Festkomiteen <fest@verkstedet.example>",
+    "til": "Alle konsulenter",
+    "emne": "Julebord 11. desember",
+    "tekst": "Julebordet er fredag 11. desember kl. 18. Nisselue er obligatorisk. Husk å føre timene før du går!"
+  }
+]

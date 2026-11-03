@@ -1,0 +1,129 @@
+{
+  "helligdager": [
+    {
+      "dato": "2026-12-25",
+      "navn": "1. juledag"
+    },
+    {
+      "dato": "2026-12-26",
+      "navn": "2. juledag"
+    }
+  ],
+  "firmaets_fridager": [
+    {
+      "dato": "2026-12-24",
+      "navn": "Julaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    },
+    {
+      "dato": "2026-12-31",
+      "navn": "Nyttårsaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    }
+  ],
+  "hendelser": [
+    {
+      "konsulenter": [
+        "alle"
+      ],
+      "fra": "2026-12-11T18:00",
+      "til": "2026-12-11T23:59",
+      "tittel": "Julebord"
+    },
+    {
+      "konsulenter": [
+        "k1",
+        "k2",
+        "k7"
+      ],
+      "fra": "2026-12-11T13:00",
+      "til": "2026-12-11T14:00",
+      "tittel": "Juleleveranse Pakkesporing: sprintavslutning"
+    },
+    {
+      "konsulenter": [
+        "k3"
+      ],
+      "fra": "2026-12-07T09:00",
+      "til": "2026-12-07T15:30",
+      "tittel": "Kunde-workshop hos Nordpolen Logistikk",
+      "sted": "Nordpolen Logistikk, Tromsø"
+    },
+    {
+      "konsulenter": [
+        "k3"
+      ],
+      "fra": "2026-12-08T09:00",
+      "til": "2026-12-08T15:30",
+      "tittel": "Kunde-workshop hos Nordpolen Logistikk",
+      "sted": "Nordpolen Logistikk, Tromsø"
+    },
+    {
+      "konsulenter": [
+        "k3"
+      ],
+      "fra": "2026-12-09T09:00",
+      "til": "2026-12-09T15:30",
+      "tittel": "Kunde-workshop hos Nordpolen Logistikk",
+      "sted": "Nordpolen Logistikk, Tromsø"
+    },
+    {
+      "konsulenter": [
+        "k3"
+      ],
+      "fra": "2026-12-10T09:00",
+      "til": "2026-12-10T15:30",
+      "tittel": "Kunde-workshop hos Nordpolen Logistikk",
+      "sted": "Nordpolen Logistikk, Tromsø"
+    },
+    {
+      "konsulenter": [
+        "k3"
+      ],
+      "fra": "2026-12-11T09:00",
+      "til": "2026-12-11T15:30",
+      "tittel": "Kunde-workshop hos Nordpolen Logistikk",
+      "sted": "Nordpolen Logistikk, Tromsø"
+    },
+    {
+      "konsulenter": [
+        "k4"
+      ],
+      "fra": "2026-12-24T08:00",
+      "til": "2026-12-28T08:00",
+      "tittel": "Julevakt Polarlys Energi"
+    },
+    {
+      "konsulenter": [
+        "k5"
+      ],
+      "fra": "2026-12-03T07:00",
+      "til": "2026-12-03T11:00",
+      "tittel": "Reise Bergen–Trondheim, kundemøte Polarlys"
+    },
+    {
+      "konsulenter": [
+        "k5"
+      ],
+      "fra": "2026-12-12T10:00",
+      "til": "2026-12-12T16:00",
+      "tittel": "Produksjonssetting målerplattform (foreløpig)"
+    },
+    {
+      "konsulenter": [
+        "k6"
+      ],
+      "fra": "2026-12-03T10:00",
+      "til": "2026-12-03T11:00",
+      "tittel": "Statusmøte Pepperkakebyen"
+    },
+    {
+      "konsulenter": [
+        "k7"
+      ],
+      "fra": "2026-12-04T09:00",
+      "til": "2026-12-04T10:00",
+      "tittel": "Ukesmøte med Randi (Nordpolen)"
+    }
+  ]
+}
