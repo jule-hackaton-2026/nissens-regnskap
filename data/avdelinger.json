@@ -1,0 +1,17 @@
+[
+  {
+    "id": "snohaug",
+    "navn": "Snøhaug",
+    "standard": true
+  },
+  {
+    "id": "bjellevik",
+    "navn": "Bjellevik",
+    "standard": false
+  },
+  {
+    "id": "grantoppen",
+    "navn": "Grantoppen",
+    "standard": false
+  }
+]

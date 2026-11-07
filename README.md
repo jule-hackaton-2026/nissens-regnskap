@@ -28,21 +28,45 @@ python main.py
 python main.py "Sjekk bare Kari Granli"
 ```
 
-Node 20.12 eller nyere, eller Python 3.10 eller nyere. Node og Python har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
+```bash
+cd java                             # eller cd kotlin, med de samme kommandoene
+./gradlew sjekk                     # gradlew.bat på Windows
+./gradlew run
+./gradlew run --args="Sjekk bare Kari Granli"
+```
+
+Node 20.12 eller nyere, Python 3.10 eller nyere, eller JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv). Alle fire har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
+
+## Tre avdelinger
+
+Eksempeloppgaven gjelder Snøhaug. Bjellevik og Grantoppen har egne konsulenter, kontrakter, avtaler og feller, i samme desember. Alle verktøyene tar `avdeling` (`snohaug`, `bjellevik` eller `grantoppen`), og uten den gjelder Snøhaug. Når verkstedet virker på Snøhaug, prøv det på de andre:
+
+```bash
+npm start -- "Det er 15. desember. Finn avvikene i desembertimene for avdeling Bjellevik før faktureringen."
+```
+
+Finner det ingenting der, har dere trolig skrevet Snøhaug inn i promptene. Bjellevik og Grantoppen har dobbelt så mange konsulenter, så en kjøring koster mer.
 
 ## Hva ligger her
 
 ```
-data/konsulenter.json   åtte konsulenter (alle oppdiktet)
-data/timer.json         timeføringer for desember, «ført» til og med 14., «prognose» etter
-data/kalender.json      helligdager, firmaets fridager og kalenderhendelser
-data/kontrakter.json    tre kontrakter med vilkår og endringer
-data/avtaler.json       e-poster om det som er avtalt
-data/svar.json          svarene konsulentene sender når de får purringen
+data/avdelinger.json    de tre avdelingene: Snøhaug (standard), Bjellevik og Grantoppen
+data/snohaug/           Snøhaug: åtte konsulenter og tre kontrakter. Eksempeloppgaven bruker denne
+data/bjellevik/         Bjellevik: fjorten konsulenter
+data/grantoppen/        Grantoppen: seksten konsulenter
+                        hver avdelingsmappe har de samme filene:
+  konsulenter.json      konsulentene (alle oppdiktet)
+  timer.json            timeføringer for desember, «ført» til og med 14., «prognose» etter
+  kalender.json         helligdager, firmaets fridager og kalenderhendelser
+  kontrakter.json       kontraktene med vilkår og endringer
+  avtaler.json          e-poster om det som er avtalt
+  svar.json             svarene konsulentene sender når de får purringen
 node/src/verksted.js    verksmesteren og nissene
 node/src/verktoy.js     verktøyene på dataene
 node/src/agent.js       agentløkken, nisse.js og sjekk.js som i verkstedet
 python/                 det samme i Python
+java/                   det samme i Java, i src/main/java/nisseverksted/ (Verksted, Verktoyene, Agent, Nisse ...)
+kotlin/                 det samme i Kotlin, i src/main/kotlin/nisseverksted/
 ```
 
 ## Hva er ferdig
@@ -72,6 +96,29 @@ nisse('spor_skrivenissen', 'Skriver purring til én konsulent. Gi den avvikene s
 
 ```python
 nisse("spor_skrivenissen", "Skriver purring til én konsulent. Gi den avvikene som gjelder personen.", **skrivenissen)
+```
+
+```java
+static final Oppsett skrivenissen = new Oppsett(
+        "skrivenissen",
+        "✍️",
+        "Du er skrivenissen. Du skriver én høflig purring ...",
+        List.of(lesTimer));
+
+// Legg den i verksmesterens verktøy:
+nisse("spor_skrivenissen", "Skriver purring til én konsulent. Gi den avvikene som gjelder personen.", skrivenissen),
+```
+
+```kotlin
+val skrivenissen = Oppsett(
+    navn = "skrivenissen",
+    ikon = "✍️",
+    system = "Du er skrivenissen. Du skriver én høflig purring ...",
+    verktøy = listOf(lesTimer),
+)
+
+// Legg den i verksmesterens verktøy:
+nisse("spor_skrivenissen", "Skriver purring til én konsulent. Gi den avvikene som gjelder personen.", skrivenissen),
 ```
 
 Nissen ser bare oppdraget. Skal den skrive om tre avvik, må de tre avvikene stå i oppdraget.

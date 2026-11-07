@@ -1,0 +1,86 @@
+[
+  {
+    "id": "b1",
+    "navn": "Synnøve Sølvberg",
+    "rolle": "Prosjektleder",
+    "epost": "synnove.solvberg@verkstedet.example"
+  },
+  {
+    "id": "b2",
+    "navn": "Anders Aurdal",
+    "rolle": "Seniorutvikler",
+    "epost": "anders.aurdal@verkstedet.example"
+  },
+  {
+    "id": "b3",
+    "navn": "Mathias Moltedal",
+    "rolle": "Utvikler",
+    "epost": "mathias.moltedal@verkstedet.example"
+  },
+  {
+    "id": "b4",
+    "navn": "Hanne Hagebakken",
+    "rolle": "Seniorutvikler",
+    "epost": "hanne.hagebakken@verkstedet.example"
+  },
+  {
+    "id": "b5",
+    "navn": "Jørgen Juvet",
+    "rolle": "Utvikler",
+    "epost": "jorgen.juvet@verkstedet.example"
+  },
+  {
+    "id": "b6",
+    "navn": "Solveig Strandås",
+    "rolle": "Utvikler",
+    "epost": "solveig.strandas@verkstedet.example"
+  },
+  {
+    "id": "b7",
+    "navn": "Even Engeli",
+    "rolle": "Driftsingeniør",
+    "epost": "even.engeli@verkstedet.example"
+  },
+  {
+    "id": "b8",
+    "navn": "Marit Myrvang",
+    "rolle": "Driftsingeniør",
+    "epost": "marit.myrvang@verkstedet.example"
+  },
+  {
+    "id": "b9",
+    "navn": "Henrik Hovland",
+    "rolle": "Utvikler",
+    "epost": "henrik.hovland@verkstedet.example"
+  },
+  {
+    "id": "b10",
+    "navn": "Lene Lyngstad",
+    "rolle": "Utvikler",
+    "epost": "lene.lyngstad@verkstedet.example"
+  },
+  {
+    "id": "b11",
+    "navn": "Ola Ospedal",
+    "rolle": "Utvikler",
+    "epost": "ola.ospedal@verkstedet.example"
+  },
+  {
+    "id": "b12",
+    "navn": "Ragnhild Rimstad",
+    "rolle": "Testleder",
+    "epost": "ragnhild.rimstad@verkstedet.example"
+  },
+  {
+    "id": "b13",
+    "navn": "Tobias Tveitane",
+    "rolle": "Driftsingeniør",
+    "epost": "tobias.tveitane@verkstedet.example"
+  },
+  {
+    "id": "b14",
+    "navn": "Sander Snekkevik",
+    "rolle": "Utvikler",
+    "epost": "sander.snekkevik@verkstedet.example"
+  }
+]

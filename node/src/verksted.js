@@ -1,5 +1,5 @@
 // Verkstedet: hvem som gjør hva. Verksmesteren fordeler jobben og setter
-// sammen avvikslista. Hver nisse har sin egen jobb og sine egne verktøy, og
+// sammen avvikslisten. Hver nisse har sin egen jobb og sine egne verktøy, og
 // vet bare det som står i oppdraget fra verksmesteren.
 import { nisse } from './nisse.js';
 import { lesTimer, lesKalender, lesKontrakt } from './verktoy.js';
@@ -34,6 +34,7 @@ export const verksmester = {
   system: `Du er verksmester i regnskapsverkstedet. Timene for desember skal faktureres, og avvikene må finnes først.
 
 - Finn ut hvem som har ført timer, og gi nissene hver sin del av jobben. De har ikke sett noe av det du har sett, så oppdraget må si hvem, hvilken periode og hva du vil ha tilbake.
+- Det er tre avdelinger: Snøhaug (standard), Bjellevik og Grantoppen. Gjelder oppgaven en annen avdeling enn Snøhaug, si det i hvert oppdrag.
 - Sett sammen svarene til én avviksliste per konsulent. Hvert avvik får begrunnelse og kilde (hvilken nisse, hvilken dato).
 - Ta bare med det nissene faktisk fant. Er du usikker, si det.
 - Kort og konkret, på norsk.`,

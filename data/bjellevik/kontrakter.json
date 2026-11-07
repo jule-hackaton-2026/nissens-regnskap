@@ -1,0 +1,62 @@
+[
+  {
+    "id": "K4",
+    "prosjekt": "P-REIN-APP",
+    "kunde": "Reinsdyrkompaniet AS",
+    "beskrivelse": "Sporingsapp for reinsdyrflokken",
+    "periode": {
+      "fra": "2026-01-01",
+      "til": "2027-03-31"
+    },
+    "timepris": 1180,
+    "ramme": "Inntil 4000 timer totalt for hele avtalen. Forbrukt til og med 30. november 2026: 3310 timer.",
+    "vilkår": [
+      "Arbeid utover rammen faktureres ikke uten et signert tillegg.",
+      "Reisetid faktureres ikke."
+    ],
+    "kundens_prosjektleder": "Rune Reinholt <rune.reinholt@reinsdyrkompaniet.example>",
+    "endringer": []
+  },
+  {
+    "id": "K5",
+    "prosjekt": "P-TRE-LAGER",
+    "kunde": "Juletrefabrikken AS",
+    "beskrivelse": "Nytt lagersystem for juletrær og pynt",
+    "periode": {
+      "fra": "2026-05-01",
+      "til": "2027-04-30"
+    },
+    "timepris": 1100,
+    "ramme": "Inntil 600 timer per kalendermåned.",
+    "vilkår": [
+      "Kurs og opplæring av egne konsulenter faktureres ikke, med mindre kunden har bestilt det skriftlig.",
+      "Reisetid faktureres ikke."
+    ],
+    "kundens_prosjektleder": "Tove Tinsel <tove.tinsel@juletrefabrikken.example>",
+    "endringer": [
+      {
+        "tillegg": 1,
+        "signert": "2026-10-01",
+        "endring": "Rammen økes fra 600 til 700 timer per kalendermåned fra 1. oktober 2026."
+      }
+    ]
+  },
+  {
+    "id": "K6",
+    "prosjekt": "P-KLANG-DRIFT",
+    "kunde": "Bjelleklang Kraft AS",
+    "beskrivelse": "Drift av kundeportal og målerdata",
+    "periode": {
+      "fra": "2025-07-01",
+      "til": "2027-06-30"
+    },
+    "timepris": 1150,
+    "ramme": "Ingen fast ramme. Månedlig rapport over timer.",
+    "vilkår": [
+      "Hver timeføring skal starte med saksnummeret fra kundens saksverktøy (BK-nnnn). Føringer uten saksnummer avvises av kunden.",
+      "Timer utover 7,5 per person per dag faktureres bare etter skriftlig forhåndsgodkjenning fra kundens driftsansvarlig."
+    ],
+    "kundens_prosjektleder": "Bjarte Bjelland <bjarte.bjelland@bjelleklang.example>",
+    "endringer": []
+  }
+]

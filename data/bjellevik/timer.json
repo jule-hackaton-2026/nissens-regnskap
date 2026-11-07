@@ -1,0 +1,2218 @@
+[
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-01",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-01",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-01",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-01",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-01",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-01",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-01",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-01",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-01",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-01",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-01",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-01",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-01",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-02",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-02",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-02",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-02",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-02",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-02",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-02",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-02",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-02",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-02",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-02",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-02",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-02",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-03",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-03",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-03",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-03",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-03",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-03",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-03",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-03",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-03",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-03",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-03",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-03",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-03",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-04",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-04",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-04",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-04",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-04",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-04",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-04",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-04",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-04",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-04",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-04",
+    "prosjekt": "INTERN-KOMPETANSE",
+    "timer": 7.5,
+    "aktivitet": "Fagdag",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-04",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-04",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-07",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-07",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-07",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-07",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-07",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-07",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-07",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-07",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-07",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-07",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-07",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-07",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-07",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-07",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og innføring",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-08",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-08",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-08",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-08",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-08",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Kurs: Kubernetes for utviklere",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-08",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-08",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-08",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-08",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-08",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-08",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-08",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-08",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-08",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-09",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-09",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-09",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-09",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-09",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Kurs: Kubernetes for utviklere",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-09",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-09",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-09",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-09",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-09",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-09",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-09",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-09",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2188: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-09",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-10",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-10",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-10",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-10",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-10",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-10",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-10",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-10",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-10",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-10",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-10",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-10",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-10",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-10",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-10",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-11",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-11",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-11",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-11",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-11",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-11",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-11",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-11",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Feilretting kundeportal",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-11",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-11",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-11",
+    "prosjekt": "INTERN-KOMPETANSE",
+    "timer": 7.5,
+    "aktivitet": "Faglig fordypning",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-11",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-11",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-11",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-14",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-14",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-14",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-14",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-14",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-14",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-14",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-14",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-14",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Oppgradering av databaser",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-14",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-14",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-14",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-14",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Sikkerhetsoppdateringer",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-14",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "ført"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-15",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-15",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-15",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-15",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-15",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-15",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-15",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-15",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-15",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-15",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-15",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-15",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-15",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2188: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-15",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-16",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-16",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-16",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-16",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-16",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-16",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-16",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-16",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2213: Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-16",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-16",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-16",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-16",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-16",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-16",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-17",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-17",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-17",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-17",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-17",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-17",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-17",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-17",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-17",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-17",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-17",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-17",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-17",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-17",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-18",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-18",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-18",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-18",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-18",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-18",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-18",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-18",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-18",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-18",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-18",
+    "prosjekt": "INTERN-KOMPETANSE",
+    "timer": 7.5,
+    "aktivitet": "Fagdag",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-18",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-18",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-18",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-21",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-21",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-21",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-21",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-21",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-21",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-21",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-21",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-21",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-21",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-21",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-21",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-21",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-21",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-22",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-22",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-22",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-22",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-22",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-22",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-22",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-22",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-22",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-22",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-22",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-22",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-22",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-22",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-23",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-23",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-23",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-23",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-23",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Integrasjon mot nettbutikken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-23",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-23",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-23",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-23",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-23",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling sporingsapp",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-23",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-23",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-23",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-23",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-28",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-28",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-28",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-28",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-28",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-28",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-28",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-28",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2226: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-28",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-28",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-28",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-28",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-28",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-28",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Utvikling lagersystem",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-29",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-29",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-29",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-29",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-29",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-29",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-29",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-29",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-29",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Drift og overvåking",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-29",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling varsler for flokken",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-29",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-29",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-29",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2207: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-29",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b1",
+    "dato": "2026-12-30",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b2",
+    "dato": "2026-12-30",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Kartvisning",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b3",
+    "dato": "2026-12-30",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b4",
+    "dato": "2026-12-30",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b5",
+    "dato": "2026-12-30",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b6",
+    "dato": "2026-12-30",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b7",
+    "dato": "2026-12-30",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "Oppgradering av databaser",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b8",
+    "dato": "2026-12-30",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2219: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b9",
+    "dato": "2026-12-30",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2194: Feilretting kundeportal",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b10",
+    "dato": "2026-12-30",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b11",
+    "dato": "2026-12-30",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b12",
+    "dato": "2026-12-30",
+    "prosjekt": "P-REIN-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b13",
+    "dato": "2026-12-30",
+    "prosjekt": "P-KLANG-DRIFT",
+    "timer": 7.5,
+    "aktivitet": "BK-2201: Sikkerhetsoppdateringer",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "b14",
+    "dato": "2026-12-30",
+    "prosjekt": "P-TRE-LAGER",
+    "timer": 7.5,
+    "aktivitet": "Dataflytting fra gammelt lager",
+    "status": "prognose"
+  }
+]

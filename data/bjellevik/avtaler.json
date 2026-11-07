@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a9",
+    "dato": "2026-11-02",
+    "fra": "Rune Reinholt <rune.reinholt@reinsdyrkompaniet.example>",
+    "til": "Synnøve Sølvberg",
+    "emne": "Timerapport oktober",
+    "tekst": "Hei Synnøve. Takk for timerapporten for oktober. Vi har god margin på rammen ut året, så bare kjør på. Hilsen Rune"
+  },
+  {
+    "id": "a10",
+    "dato": "2026-11-12",
+    "fra": "Tove Tinsel <tove.tinsel@juletrefabrikken.example>",
+    "til": "Hanne Hagebakken",
+    "emne": "Kubernetes",
+    "tekst": "Hei Hanne. Vi flytter lageret over på Kubernetes i januar. Det hadde vært fint om noen av dere kunne det før den tid. Kan dere se på et kurs? Hilsen Tove"
+  },
+  {
+    "id": "a11",
+    "dato": "2026-11-25",
+    "fra": "Bjarte Bjelland <bjarte.bjelland@bjelleklang.example>",
+    "til": "Avdeling Bjellevik",
+    "emne": "Saksnummer på timene",
+    "tekst": "Hei. En påminnelse før jul: hver timeføring må starte med saksnummeret fra saksverktøyet vårt (BK-nnnn). Føringer uten saksnummer blir avvist i fakturakontrollen vår. Takk! Bjarte"
+  },
+  {
+    "id": "a12",
+    "dato": "2026-12-02",
+    "fra": "HR <hr@verkstedet.example>",
+    "til": "Avdeling Bjellevik",
+    "emne": "Velkommen til Sander",
+    "tekst": "Hei alle. Sander Snekkevik begynner hos oss mandag 7. desember. Han skal på Juletrefabrikken sammen med Hanne. Ta godt imot ham! Hilsen HR"
+  },
+  {
+    "id": "a13",
+    "dato": "2026-12-01",
+    "fra": "Økonomi <okonomi@verkstedet.example>",
+    "til": "Alle konsulenter",
+    "emne": "Timer for desember må leveres 15. desember",
+    "tekst": "Hei alle. På grunn av juleferien fakturerer vi desember før jul. Før timene til og med 14. desember, og legg inn resten av måneden som prognose innen 15. desember kl. 12. Prognosen rettes i januar hvis noe endrer seg. God jul fra økonomi"
+  },
+  {
+    "id": "a14",
+    "dato": "2026-11-30",
+    "fra": "Festkomiteen <fest@verkstedet.example>",
+    "til": "Avdeling Bjellevik",
+    "emne": "Julebord 4. desember",
+    "tekst": "Julebordet i Bjellevik er fredag 4. desember kl. 19 på sjøhuset. Nisselue er obligatorisk. Husk å føre timene før du går!"
+  },
+  {
+    "id": "a15",
+    "dato": "2026-12-08",
+    "fra": "Tove Tinsel <tove.tinsel@juletrefabrikken.example>",
+    "til": "Hanne Hagebakken",
+    "emne": "Demo",
+    "tekst": "Takk for en fin demo i dag! Vi tar gjerne en ny i januar, når lageret er flyttet. Tove"
+  }
+]

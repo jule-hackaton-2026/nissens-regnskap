@@ -1,0 +1,61 @@
+[
+  {
+    "id": "K8",
+    "prosjekt": "P-MISTEL-BANK",
+    "kunde": "Misteltein Sparebank",
+    "beskrivelse": "Ny nettbank",
+    "periode": {
+      "fra": "2026-02-01",
+      "til": "2027-06-30"
+    },
+    "timepris": 1250,
+    "ramme": "Ingen fast ramme. Månedlig rapport over timer.",
+    "vilkår": [
+      "Support (brukerhenvendelser) faktureres per time med timeprisen.",
+      "Reisetid faktureres ikke."
+    ],
+    "kundens_prosjektleder": "Mona Mistelberg <mona.mistelberg@misteltein.example>",
+    "endringer": [
+      {
+        "tillegg": 1,
+        "signert": "2026-11-18",
+        "endring": "Fra 1. desember 2026 inngår support (brukerhenvendelser) i en fast månedspris på 40 000 kr. Support-timene faktureres ikke lenger per time, men føres fortsatt på prosjektet med aktivitet «Support»."
+      }
+    ]
+  },
+  {
+    "id": "K9",
+    "prosjekt": "P-STJERNE-DATA",
+    "kunde": "Stjerneskudd Media AS",
+    "beskrivelse": "Flytting av dataplattformen til skyen",
+    "periode": {
+      "fra": "2026-06-01",
+      "til": "2027-03-31"
+    },
+    "timepris": 1300,
+    "ramme": "Inntil 900 timer per kalendermåned.",
+    "vilkår": [
+      "Timer utover 7,5 per person per dag faktureres bare med skriftlig forhåndsgodkjenning fra kundens prosjektleder.",
+      "Helgearbeid krever skriftlig forhåndsgodkjenning fra kundens prosjektleder."
+    ],
+    "kundens_prosjektleder": "Stella Stjernholm <stella.stjernholm@stjerneskudd.example>",
+    "endringer": []
+  },
+  {
+    "id": "K10",
+    "prosjekt": "P-LJOS-APP",
+    "kunde": "Juleljos AS",
+    "beskrivelse": "App for styring av julebelysning",
+    "periode": {
+      "fra": "2026-09-01",
+      "til": "2027-08-31"
+    },
+    "timepris": 1150,
+    "ramme": "Inntil 1200 timer per kalendermåned.",
+    "vilkår": [
+      "Reisetid faktureres ikke."
+    ],
+    "kundens_prosjektleder": "Lars Lysgaard <lars.lysgaard@juleljos.example>",
+    "endringer": []
+  }
+]

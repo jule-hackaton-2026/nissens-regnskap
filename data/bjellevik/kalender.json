@@ -1,0 +1,102 @@
+{
+  "helligdager": [
+    {
+      "dato": "2026-12-25",
+      "navn": "1. juledag"
+    },
+    {
+      "dato": "2026-12-26",
+      "navn": "2. juledag"
+    }
+  ],
+  "firmaets_fridager": [
+    {
+      "dato": "2026-12-24",
+      "navn": "Julaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    },
+    {
+      "dato": "2026-12-31",
+      "navn": "Nyttårsaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    }
+  ],
+  "hendelser": [
+    {
+      "konsulenter": [
+        "alle"
+      ],
+      "fra": "2026-12-04T19:00",
+      "til": "2026-12-04T23:59",
+      "tittel": "Julebord Bjellevik"
+    },
+    {
+      "konsulenter": [
+        "b1",
+        "b2",
+        "b3",
+        "b10",
+        "b12"
+      ],
+      "fra": "2026-12-10T13:00",
+      "til": "2026-12-10T14:00",
+      "tittel": "Sprintdemo for Reinsdyrkompaniet"
+    },
+    {
+      "konsulenter": [
+        "b4",
+        "b5",
+        "b6",
+        "b11"
+      ],
+      "fra": "2026-12-08T10:00",
+      "til": "2026-12-08T11:00",
+      "tittel": "Demo for Juletrefabrikken"
+    },
+    {
+      "konsulenter": [
+        "b5"
+      ],
+      "fra": "2026-12-08T09:00",
+      "til": "2026-12-08T16:00",
+      "tittel": "Kurs: Kubernetes for utviklere (eksternt kurs)",
+      "sted": "Kurssenteret, Bergen"
+    },
+    {
+      "konsulenter": [
+        "b5"
+      ],
+      "fra": "2026-12-09T09:00",
+      "til": "2026-12-09T16:00",
+      "tittel": "Kurs: Kubernetes for utviklere (eksternt kurs)",
+      "sted": "Kurssenteret, Bergen"
+    },
+    {
+      "konsulenter": [
+        "b14"
+      ],
+      "fra": "2026-12-07T09:00",
+      "til": "2026-12-07T10:00",
+      "tittel": "Første arbeidsdag: velkommen og oppstart med Hanne"
+    },
+    {
+      "konsulenter": [
+        "b7",
+        "b8",
+        "b9",
+        "b13"
+      ],
+      "fra": "2026-12-02T09:00",
+      "til": "2026-12-02T09:30",
+      "tittel": "Driftsmøte Bjelleklang"
+    },
+    {
+      "konsulenter": [
+        "b1"
+      ],
+      "fra": "2026-12-03T14:00",
+      "til": "2026-12-03T15:00",
+      "tittel": "Statusmøte med Rune (Reinsdyrkompaniet)"
+    }
+  ]
+}

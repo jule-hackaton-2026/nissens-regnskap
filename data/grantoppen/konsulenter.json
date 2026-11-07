@@ -1,0 +1,98 @@
+[
+  {
+    "id": "g1",
+    "navn": "Vilde Vintervik",
+    "rolle": "Prosjektleder",
+    "epost": "vilde.vintervik@verkstedet.example"
+  },
+  {
+    "id": "g2",
+    "navn": "Erlend Eikrem",
+    "rolle": "Seniorutvikler",
+    "epost": "erlend.eikrem@verkstedet.example"
+  },
+  {
+    "id": "g3",
+    "navn": "Ida Isdal",
+    "rolle": "Utvikler",
+    "epost": "ida.isdal@verkstedet.example"
+  },
+  {
+    "id": "g4",
+    "navn": "Kristoffer Kvamme",
+    "rolle": "Seniorutvikler",
+    "epost": "kristoffer.kvamme@verkstedet.example"
+  },
+  {
+    "id": "g5",
+    "navn": "Thea Tjeldflåt",
+    "rolle": "Utvikler",
+    "epost": "thea.tjeldflat@verkstedet.example"
+  },
+  {
+    "id": "g6",
+    "navn": "Magnus Moen",
+    "rolle": "Utvikler",
+    "epost": "magnus.moen@verkstedet.example"
+  },
+  {
+    "id": "g7",
+    "navn": "Nora Nesheim",
+    "rolle": "Dataingeniør",
+    "epost": "nora.nesheim@verkstedet.example"
+  },
+  {
+    "id": "g8",
+    "navn": "Eirik Ekornes",
+    "rolle": "Utvikler",
+    "epost": "eirik.ekornes@verkstedet.example"
+  },
+  {
+    "id": "g9",
+    "navn": "Silje Skjold",
+    "rolle": "Seniorutvikler",
+    "epost": "silje.skjold@verkstedet.example"
+  },
+  {
+    "id": "g10",
+    "navn": "Jonas Jordal",
+    "rolle": "Utvikler",
+    "epost": "jonas.jordal@verkstedet.example"
+  },
+  {
+    "id": "g11",
+    "navn": "Maria Mohagen",
+    "rolle": "Designer",
+    "epost": "maria.mohagen@verkstedet.example"
+  },
+  {
+    "id": "g12",
+    "navn": "Kaja Kleppe",
+    "rolle": "Utvikler",
+    "epost": "kaja.kleppe@verkstedet.example"
+  },
+  {
+    "id": "g13",
+    "navn": "Petra Pedersen",
+    "rolle": "Testleder",
+    "epost": "petra.pedersen@verkstedet.example"
+  },
+  {
+    "id": "g14",
+    "navn": "Aslak Aamodt",
+    "rolle": "Utvikler",
+    "epost": "aslak.aamodt@verkstedet.example"
+  },
+  {
+    "id": "g15",
+    "navn": "Hedvig Hestnes",
+    "rolle": "Dataingeniør",
+    "epost": "hedvig.hestnes@verkstedet.example"
+  },
+  {
+    "id": "g16",
+    "navn": "Ruben Rongved",
+    "rolle": "Utvikler",
+    "epost": "ruben.rongved@verkstedet.example"
+  }
+]

@@ -1,0 +1,58 @@
+[
+  {
+    "id": "a16",
+    "dato": "2026-11-18",
+    "fra": "Mona Mistelberg <mona.mistelberg@misteltein.example>",
+    "til": "Vilde Vintervik",
+    "emne": "Tillegg 1 signert",
+    "tekst": "Hei Vilde. Tillegg 1 om support er signert hos oss. Fint at vi får en fast pris på det fra desember. Hilsen Mona"
+  },
+  {
+    "id": "a17",
+    "dato": "2026-12-01",
+    "fra": "Stella Stjernholm <stella.stjernholm@stjerneskudd.example>",
+    "til": "Kristoffer Kvamme",
+    "emne": "Overtid Magnus",
+    "tekst": "Hei Kristoffer. Jeg godkjenner inntil 1,5 timer ekstra per dag for Magnus Moen i desember, så vi rekker migreringen. Hilsen Stella"
+  },
+  {
+    "id": "a18",
+    "dato": "2026-12-02",
+    "fra": "Stella Stjernholm <stella.stjernholm@stjerneskudd.example>",
+    "til": "Kristoffer Kvamme",
+    "emne": "Helgearbeid 5.–6. desember",
+    "tekst": "Hei igjen. Jeg godkjenner helgearbeid lørdag 5. og søndag 6. desember for migreringen, inntil 8 timer per dag for deg. Stella"
+  },
+  {
+    "id": "a19",
+    "dato": "2026-12-03",
+    "fra": "Salg <salg@verkstedet.example>",
+    "til": "Silje Skjold, Vilde Vintervik",
+    "emne": "Nissefar Eiendom",
+    "tekst": "Hei Silje. Kontrakten med Nissefar Eiendom AS er på vei til signering hos dem. Start gjerne mandag 7. desember og før timene på P-NISSEFAR-NY, så ordner vi papirene. Hilsen salg"
+  },
+  {
+    "id": "a20",
+    "dato": "2026-12-01",
+    "fra": "Økonomi <okonomi@verkstedet.example>",
+    "til": "Alle konsulenter",
+    "emne": "Timer for desember må leveres 15. desember",
+    "tekst": "Hei alle. På grunn av juleferien fakturerer vi desember før jul. Før timene til og med 14. desember, og legg inn resten av måneden som prognose innen 15. desember kl. 12. Prognosen rettes i januar hvis noe endrer seg. God jul fra økonomi"
+  },
+  {
+    "id": "a21",
+    "dato": "2026-12-10",
+    "fra": "Stella Stjernholm <stella.stjernholm@stjerneskudd.example>",
+    "til": "Kristoffer Kvamme",
+    "emne": "Overtid Magnus",
+    "tekst": "Hei. Budsjettet vårt strammes inn før nyttår. Overtiden for Magnus gjelder til og med fredag 11. desember. Fra mandag 14. desember er det vanlige dager igjen. Stella"
+  },
+  {
+    "id": "a22",
+    "dato": "2026-11-27",
+    "fra": "Festkomiteen <fest@verkstedet.example>",
+    "til": "Avdeling Grantoppen",
+    "emne": "Julebord 10. desember",
+    "tekst": "Julebordet i Grantoppen er torsdag 10. desember kl. 18. Ta med en pakke til 100 kr. Husk å føre timene før du går!"
+  }
+]

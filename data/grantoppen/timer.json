@@ -1,0 +1,2738 @@
+[
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-01",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-01",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-01",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-01",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-01",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-01",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-01",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-02",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-02",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-02",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-02",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-02",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-02",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-02",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-03",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-03",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-03",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-03",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-03",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-03",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-03",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-04",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-04",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-04",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-04",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-04",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-04",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-04",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-05",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 8,
+    "aktivitet": "Migrering av dataplattform (helg)",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-06",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 8,
+    "aktivitet": "Migrering av dataplattform (helg)",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Planlegging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-07",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-07",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-07",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-07",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-07",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-07",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-07",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-07",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-07",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-07",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-07",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-07",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-08",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-08",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-08",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-08",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-08",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-08",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Arkitekturskisse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-08",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-08",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-08",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-08",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-08",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-08",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-09",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-09",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-09",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-09",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-09",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-09",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-09",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-09",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-09",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-09",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-09",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-09",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-10",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-10",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-10",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-10",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-10",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-10",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-10",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-10",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-10",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-10",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-10",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-10",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Universell utforming",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-11",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-11",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-11",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-11",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-11",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-11",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-11",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-11",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-11",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-11",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-11",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-11",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-14",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-14",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-14",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-14",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-14",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-14",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-14",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-14",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-14",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-14",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-14",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-14",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "ført"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-15",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-15",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-15",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-15",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-15",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-15",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Arkitekturskisse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-15",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-15",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-15",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-15",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-15",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-15",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-16",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-16",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-16",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-16",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-16",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-16",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-16",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-16",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-16",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-16",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-16",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-16",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Universell utforming",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-17",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-17",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-17",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-17",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-17",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-17",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-17",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-17",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-17",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-17",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-17",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-17",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-18",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-18",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-18",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-18",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-18",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-18",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Arkitekturskisse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-18",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-18",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-18",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-18",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-18",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-18",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-21",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-21",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-21",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-21",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-21",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-21",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-21",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-21",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-21",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-21",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-21",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-21",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-22",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-22",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-22",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-22",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-22",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-22",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-22",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-22",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-22",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-22",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-22",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-22",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kundemøte",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling innlogging",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-23",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-23",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-23",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 9,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-23",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-23",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-23",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Arkitekturskisse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-23",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-23",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-23",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-23",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-23",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-23",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-28",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-28",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-28",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-28",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-28",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-28",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-28",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-28",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Brukertesting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-28",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testplan",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-28",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-28",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-28",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-29",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-29",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-29",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-29",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-29",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-29",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Kartlegging av behov",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-29",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-29",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-29",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-29",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-29",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-29",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g1",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Prosjektledelse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g2",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Utvikling nettbank",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 2.5,
+    "aktivitet": "Support",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g3",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 5,
+    "aktivitet": "Kodegjennomgang",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g4",
+    "dato": "2026-12-30",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Oppsett av skymiljø",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g5",
+    "dato": "2026-12-30",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g6",
+    "dato": "2026-12-30",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Migrering av dataplattform",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g7",
+    "dato": "2026-12-30",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Datamodellering",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g8",
+    "dato": "2026-12-30",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Feilretting",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g9",
+    "dato": "2026-12-30",
+    "prosjekt": "P-NISSEFAR-NY",
+    "timer": 7.5,
+    "aktivitet": "Oppstart og analyse",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g10",
+    "dato": "2026-12-30",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g11",
+    "dato": "2026-12-30",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Design",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g12",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Universell utforming",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g13",
+    "dato": "2026-12-30",
+    "prosjekt": "P-MISTEL-BANK",
+    "timer": 7.5,
+    "aktivitet": "Testing",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g14",
+    "dato": "2026-12-30",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling app",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g15",
+    "dato": "2026-12-30",
+    "prosjekt": "P-STJERNE-DATA",
+    "timer": 7.5,
+    "aktivitet": "Testing av dataflyt",
+    "status": "prognose"
+  },
+  {
+    "konsulent": "g16",
+    "dato": "2026-12-30",
+    "prosjekt": "P-LJOS-APP",
+    "timer": 7.5,
+    "aktivitet": "Utvikling styringstjeneste",
+    "status": "prognose"
+  }
+]

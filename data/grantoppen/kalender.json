@@ -1,0 +1,87 @@
+{
+  "helligdager": [
+    {
+      "dato": "2026-12-25",
+      "navn": "1. juledag"
+    },
+    {
+      "dato": "2026-12-26",
+      "navn": "2. juledag"
+    }
+  ],
+  "firmaets_fridager": [
+    {
+      "dato": "2026-12-24",
+      "navn": "Julaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    },
+    {
+      "dato": "2026-12-31",
+      "navn": "Nyttårsaften",
+      "merknad": "Fri hos oss. Arbeid denne dagen må være avtalt, for eksempel vakt."
+    }
+  ],
+  "hendelser": [
+    {
+      "konsulenter": [
+        "alle"
+      ],
+      "fra": "2026-12-10T18:00",
+      "til": "2026-12-10T23:59",
+      "tittel": "Julebord Grantoppen"
+    },
+    {
+      "konsulenter": [
+        "g4"
+      ],
+      "fra": "2026-12-05T08:00",
+      "til": "2026-12-06T18:00",
+      "tittel": "Migrering av dataplattformen (helg)"
+    },
+    {
+      "konsulenter": [
+        "g12"
+      ],
+      "fra": "2026-12-16T00:00",
+      "til": "2026-12-18T23:59",
+      "tittel": "Ferie"
+    },
+    {
+      "konsulenter": [
+        "g9",
+        "g1"
+      ],
+      "fra": "2026-12-07T09:00",
+      "til": "2026-12-07T11:00",
+      "tittel": "Oppstartsmøte Nissefar Eiendom"
+    },
+    {
+      "konsulenter": [
+        "g4",
+        "g5",
+        "g6",
+        "g7",
+        "g15"
+      ],
+      "fra": "2026-12-11T13:00",
+      "til": "2026-12-11T14:00",
+      "tittel": "Sprintdemo for Stjerneskudd"
+    },
+    {
+      "konsulenter": [
+        "g11"
+      ],
+      "fra": "2026-12-15T10:00",
+      "til": "2026-12-15T12:00",
+      "tittel": "Brukertest hos Juleljos"
+    },
+    {
+      "konsulenter": [
+        "g1"
+      ],
+      "fra": "2026-12-02T13:00",
+      "til": "2026-12-02T14:00",
+      "tittel": "Statusmøte med Mona (Misteltein)"
+    }
+  ]
+}
