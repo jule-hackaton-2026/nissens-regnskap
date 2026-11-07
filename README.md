@@ -35,7 +35,14 @@ cd java                             # eller cd kotlin, med de samme kommandoene
 ./gradlew run --args="Sjekk bare Kari Granli"
 ```
 
-Node 20.12 eller nyere, Python 3.10 eller nyere, eller JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv). Alle fire har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
+```bash
+cd go
+go run ./sjekk
+go run .
+go run . "Sjekk bare Kari Granli"
+```
+
+Node 20.12 eller nyere, Python 3.10 eller nyere, JDK 21 eller nyere for Java og Kotlin (`./gradlew` laster ned Gradle selv), eller Go 1.24 eller nyere. Alle fem har samme navn på alt og leser de samme dataene, så et team kan ha nisser i hvert sitt språk.
 
 ## Tre avdelinger
 
@@ -67,6 +74,7 @@ node/src/agent.js       agentløkken, nisse.js og sjekk.js som i verkstedet
 python/                 det samme i Python
 java/                   det samme i Java, i src/main/java/nisseverksted/ (Verksted, Verktoyene, Agent, Nisse ...)
 kotlin/                 det samme i Kotlin, i src/main/kotlin/nisseverksted/
+go/                     det samme i Go: verksted.go, verktoyene.go, og agent/ med løkken
 ```
 
 ## Hva er ferdig
@@ -119,6 +127,18 @@ val skrivenissen = Oppsett(
 
 // Legg den i verksmesterens verktøy:
 nisse("spor_skrivenissen", "Skriver purring til én konsulent. Gi den avvikene som gjelder personen.", skrivenissen),
+```
+
+```go
+var skrivenissen = agent.Oppsett{
+	Navn:    "skrivenissen",
+	Ikon:    "✍️",
+	System:  "Du er skrivenissen. Du skriver én høflig purring ...",
+	Verktoy: []agent.Verktoy{lesTimer},
+}
+
+// Legg den i verksmesterens verktøy:
+agent.Nisse("spor_skrivenissen", "Skriver purring til én konsulent. Gi den avvikene som gjelder personen.", skrivenissen),
 ```
 
 Nissen ser bare oppdraget. Skal den skrive om tre avvik, må de tre avvikene stå i oppdraget.
