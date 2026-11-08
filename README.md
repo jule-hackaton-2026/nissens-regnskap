@@ -9,7 +9,7 @@ Hele oppgaveteksten, med de tre nivåene, står på infosiden.
 ## Kom i gang
 
 ```bash
-cp .env.example .env        # lim inn API-nøkkelen fra Nisserådet
+cp .env.example .env        # lim inn API-nøkkelen du har fått av arrangørene
 ```
 
 ```bash
