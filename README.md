@@ -54,6 +54,18 @@ npm start -- "Det er 15. desember. Finn avvikene i desembertimene for avdeling B
 
 Finner det ingenting der, har dere trolig skrevet Snøhaug inn i promptene. Bjellevik og Grantoppen har dobbelt så mange konsulenter, så en kjøring koster mer.
 
+## Hendelsesloggen
+
+Agentløkken skriver hver hendelse fra siste kjøring til `logg/verksted.js`, én linje per hendelse:
+hvem som starter, tenker (med tokens), bruker et verktøy, gir en nisse et oppdrag og får svar. Bruk den
+hvis dere vil lage noe eget, eller la den ligge. Formatet:
+
+```js
+verksted({"n":4,"ms":5,"type":"oppdrag","agent":"verksmesteren","til":"lagernissen","verktoy":"spor_lagernissen","tekst":"..."});
+```
+
+Typene er `start`, `tenker`, `verktoy`, `oppdrag`, `svar` og `ferdig`. `VERKSTED_LOGG=0` i `.env` slår den av.
+
 ## Hva ligger her
 
 ```
@@ -75,6 +87,7 @@ python/                 det samme i Python
 java/                   det samme i Java, i src/main/java/nisseverksted/ (Verksted, Verktoyene, Agent, Nisse ...)
 kotlin/                 det samme i Kotlin, i src/main/kotlin/nisseverksted/
 go/                     det samme i Go: verksted.go, verktoyene.go, og agent/ med løkken
+logg/verksted.js        hendelsene fra siste kjøring (ikke i git)
 ```
 
 ## Hva er ferdig
